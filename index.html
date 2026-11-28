@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipForge AI — Live Cloud Progress</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --card-border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --purple: #a855f7;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #111b33 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px 16px 48px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .header {
+      display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center;
+      margin-bottom: 22px; padding: 18px 20px; border-radius: 16px;
+      background: rgba(17, 24, 39, 0.85); border: 1px solid var(--card-border);
+      backdrop-filter: blur(10px);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+      display: grid; place-items: center; font-weight: 800; font-size: 18px; color: #fff;
+    }
+    h1 { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px;
+      border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: #1f2937; border: 1px solid #374151;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .dot.night { background: var(--amber); }
+    .btn {
+      cursor: pointer; border: 1px solid #374151; background: #1f2937; color: var(--text);
+      padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      text-decoration: none; transition: 0.15s;
+    }
+    .btn:hover { background: #374151; }
+    .btn.primary { background: #0284c7; border-color: #0ea5e9; }
+    .btn.primary:hover { background: #0369a1; }
+
+    .kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px; margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--card-border);
+      border-radius: 14px; padding: 16px 18px;
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-val { font-size: 26px; font-weight: 700; margin-top: 6px; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .series-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card {
+      background: var(--card); border: 1px solid var(--card-border);
+      border-radius: 16px; padding: 20px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+    .series-title { font-size: 18px; font-weight: 700; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+    .badge {
+      font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 6px;
+      background: #1f2937; color: #d1d5db; border: 1px solid #374151;
+    }
+    .badge.ok { background: rgba(34, 197, 94, 0.12); color: #4ade80; border-color: rgba(34, 197, 94, 0.3); }
+    .badge.info { background: rgba(56, 189, 248, 0.12); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
+
+    .progress-wrap { margin: 14px 0; }
+    .progress-meta { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; color: #d1d5db; }
+    .bar { height: 10px; background: #1f2937; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #a855f7); border-radius: 999px; transition: width 0.4s; }
+
+    .slots-label { font-size: 12px; color: var(--muted); margin: 14px 0 8px; }
+    .slots { display: flex; flex-wrap: wrap; gap: 6px; }
+    .slot {
+      font-size: 11px; padding: 4px 8px; border-radius: 6px; font-weight: 600;
+      background: #1f2937; color: var(--muted); border: 1px solid #374151;
+    }
+    .slot.done { background: rgba(34, 197, 94, 0.14); color: #4ade80; border-color: rgba(34, 197, 94, 0.35); }
+    .slot.next { background: rgba(56, 189, 248, 0.16); color: #38bdf8; border-color: #38bdf8; }
+
+    .history-list { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+    .hist-item {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 12px 14px; border-radius: 12px; background: #0f1624; border: 1px solid #1f2937;
+    }
+    .hist-title { font-size: 14px; font-weight: 600; }
+    .hist-time { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .hist-links { display: flex; gap: 8px; }
+    .link-btn {
+      font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 8px;
+      text-decoration: none; color: #fff;
+    }
+    .yt { background: #dc2626; }
+    .ig { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
+    .empty { color: var(--muted); font-size: 14px; padding: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">CF</div>
+        <div>
+          <h1>ClipForge AI — Live Cloud Monitor</h1>
+          <div class="subtitle" id="sync-info">Loading live cloud status...</div>
+        </div>
+      </div>
+      <div class="actions">
+        <span class="pill" id="window-pill"><span class="dot" id="window-dot"></span><span id="window-text">Checking...</span></span>
+        <button class="btn" onclick="loadStatus(true)">Refresh</button>
+        <a class="btn primary" href="https://github.com/Dhruvit2053/clipforge-auto-publisher/actions" target="_blank" rel="noopener">GitHub Actions</a>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="kpi-label">Next Upload Countdown</div>
+        <div class="kpi-val" id="kpi-countdown">--:--:--</div>
+        <div class="kpi-sub" id="kpi-next-slot">Calculating IST schedule...</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Today's Uploads</div>
+        <div class="kpi-val" id="kpi-today">0 / 0</div>
+        <div class="kpi-sub" id="kpi-ist-clock">IST Clock: --:--:--</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Total Published</div>
+        <div class="kpi-val" id="kpi-total-uploaded">0</div>
+        <div class="kpi-sub" id="kpi-remaining">0 parts remaining</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">YouTube Guardian</div>
+        <div class="kpi-val" id="kpi-guardian">Active</div>
+        <div class="kpi-sub" id="kpi-guardian-sub">Last scan: --</div>
+      </div>
+    </div>
+
+    <div class="series-grid" id="series-grid"></div>
+
+    <div class="card">
+      <div class="card-top" style="margin-bottom: 6px;">
+        <div>
+          <div class="series-title">Recent Cloud Uploads</div>
+          <div class="subtitle">Latest published YouTube Shorts & Instagram Reels</div>
+        </div>
+      </div>
+      <div class="history-list" id="history-list">
+        <div class="empty">Loading recent uploads...</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cachedData = null;
+
+    function getIstNow() {
+      const now = new Date();
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      return new Date(utcMs + 5.5 * 3600 * 1000);
+    }
+
+    function formatDuration(sec) {
+      sec = Math.max(0, Math.floor(sec));
+      const h = String(Math.floor(sec / 3600)).padStart(2, '0');
+      const m = String(Math.floor((sec % 3600) / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${h}:${m}:${s}`;
+    }
+
+    function updateClocks() {
+      const ist = getIstNow();
+      const hh = String(ist.getHours()).padStart(2, '0');
+      const mm = String(ist.getMinutes()).padStart(2, '0');
+      const ss = String(ist.getSeconds()).padStart(2, '0');
+      document.getElementById('kpi-ist-clock').textContent = `IST Clock: ${hh}:${mm}:${ss}`;
+
+      if (!cachedData) return;
+
+      const startH = cachedData.active_window?.start_hour ?? 9;
+      const endH = cachedData.active_window?.end_hour ?? 21;
+      const nowMin = ist.getHours() * 60 + ist.getMinutes();
+      const inWindow = nowMin >= startH * 60 && nowMin <= endH * 60;
+
+      const dot = document.getElementById('window-dot');
+      const winText = document.getElementById('window-text');
+      if (inWindow) {
+        dot.classList.remove('night');
+        winText.textContent = `Active Window (${String(startH).padStart(2,'0')}:00–${String(endH).padStart(2,'0')}:00 IST)`;
+      } else {
+        dot.classList.add('night');
+        winText.textContent = `Night Mode (Resumes ${String(startH).padStart(2,'0')}:00 IST)`;
+      }
+
+      // Find soonest upcoming slot across active series
+      let bestWaitSec = null;
+      let bestLabel = '';
+      const todayKey = `${ist.getFullYear()}-${String(ist.getMonth()+1).padStart(2,'0')}-${String(ist.getDate()).padStart(2,'0')}`;
+
+      for (const s of cachedData.series || []) {
+        if (!s.is_active || (s.total_parts > 0 && s.current_part > s.total_parts)) continue;
+        const todayCount = s.today_date === todayKey ? (s.today_upload_count || 0) : 0;
+        if (todayCount >= s.daily_limit) continue;
+
+        const slots = s.slots || [];
+        const nextSlot = slots[todayCount] || slots[0];
+        if (!nextSlot) continue;
+
+        const target = new Date(ist);
+        target.setHours(nextSlot.hour, nextSlot.minute, 0, 0);
+        let diffSec = (target.getTime() - ist.getTime()) / 1000;
+        if (diffSec < 0 && !inWindow && nowMin > endH * 60) {
+          target.setDate(target.getDate() + 1);
+          target.setHours(startH, 0, 0, 0);
+          diffSec = (target.getTime() - ist.getTime()) / 1000;
+        } else if (diffSec < 0) {
+          diffSec = 0; // Due on next 30-min GitHub Actions tick
+        }
+
+        if (bestWaitSec === null || diffSec < bestWaitSec) {
+          bestWaitSec = diffSec;
+          bestLabel = `${s.title} • ${nextSlot.time} IST`;
+        }
+      }
+
+      if (bestWaitSec === null) {
+        const tomorrow = new Date(ist);
+        if (nowMin >= startH * 60) tomorrow.setDate(tomorrow.getDate() + 1);
+        tomorrow.setHours(startH, 0, 0, 0);
+        bestWaitSec = (tomorrow.getTime() - ist.getTime()) / 1000;
+        bestLabel = `All today's quotas done • Next 09:00 IST`;
+      }
+
+      document.getElementById('kpi-countdown').textContent = bestWaitSec === 0 ? 'DUE NOW' : formatDuration(bestWaitSec);
+      document.getElementById('kpi-next-slot').textContent = bestLabel;
+    }
+
+    function render(data) {
+      cachedData = data;
+      document.getElementById('sync-info').textContent = `Last synced: ${data.updated_at_ist || data.updated_at}`;
+
+      const ist = getIstNow();
+      const todayKey = `${ist.getFullYear()}-${String(ist.getMonth()+1).padStart(2,'0')}-${String(ist.getDate()).padStart(2,'0')}`;
+      const series = data.series || [];
+
+      let todayDone = 0, todayCap = 0, totalDone = 0, totalRem = 0;
+      const grid = document.getElementById('series-grid');
+      grid.innerHTML = '';
+
+      const allRecent = [];
+
+      for (const s of series) {
+        const sToday = s.today_date === todayKey ? (s.today_upload_count || 0) : 0;
+        if (s.is_active) {
+          todayDone += sToday;
+          todayCap += s.daily_limit || 0;
+        }
+        totalDone += s.uploaded_count || 0;
+        totalRem += s.remaining_count || 0;
+
+        const pct = s.total_parts > 0 ? Math.min(100, (s.uploaded_count / s.total_parts) * 100) : 0;
+        const ep = s.current_episode;
+        const epText = ep ? `EP ${String(ep.episode_num).padStart(2,'0')} (Part ${ep.ep_part_index}/${ep.total_ep_parts})` : '—';
+
+        const slotHtml = (s.slots || []).map((slot, idx) => {
+          const cls = idx < sToday ? 'slot done' : (idx === sToday ? 'slot next' : 'slot');
+          return `<span class="${cls}">${slot.time}</span>`;
+        }).join('');
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-top">
+            <div>
+              <div class="series-title">${s.title}</div>
+              <div class="badges">
+                <span class="badge ${s.is_active ? 'ok' : ''}">${s.is_active ? 'ACTIVE' : 'PAUSED'}</span>
+                <span class="badge info">${epText}</span>
+                ${s.youtube_enabled ? '<span class="badge">YouTube</span>' : ''}
+                ${s.instagram_enabled ? '<span class="badge">Instagram</span>' : ''}
+              </div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:20px;font-weight:700">${sToday} / ${s.daily_limit}</div>
+              <div style="font-size:11px;color:var(--muted)">Today</div>
+            </div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-meta">
+              <span>Next: PART • ${String(s.current_part).padStart(3,'0')}</span>
+              <span>${s.uploaded_count} / ${s.total_parts} (${pct.toFixed(1)}%)</span>
+            </div>
+            <div class="bar"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
+          </div>
+          <div class="slots-label">Today's 9 AM – 9 PM IST Slots</div>
+          <div class="slots">${slotHtml}</div>
+        `;
+        grid.appendChild(card);
+
+        for (const h of s.recent_history || []) {
+          allRecent.push({ ...h, series_title: s.title });
+        }
+      }
+
+      document.getElementById('kpi-today').textContent = `${todayDone} / ${todayCap}`;
+      document.getElementById('kpi-total-uploaded').textContent = totalDone;
+      document.getElementById('kpi-remaining').textContent = `${totalRem} parts remaining`;
+
+      const g = data.guardian || {};
+      document.getElementById('kpi-guardian').textContent = `${g.revived_count || 0} Revived`;
+      document.getElementById('kpi-guardian-sub').textContent = `Last scan: ${g.last_check || 'Pending'}`;
+
+      allRecent.sort((a, b) => (b.uploaded_at || '').localeCompare(a.uploaded_at || ''));
+      const histEl = document.getElementById('history-list');
+      if (!allRecent.length) {
+        histEl.innerHTML = '<div class="empty">No uploads recorded yet.</div>';
+      } else {
+        histEl.innerHTML = allRecent.slice(0, 20).map(item => `
+          <div class="hist-item">
+            <div>
+              <div class="hist-title">${item.series_title} — EP ${String(item.episode_num || 1).padStart(2,'0')} • PART ${String(item.part).padStart(3,'0')}</div>
+              <div class="hist-time">${item.uploaded_at || ''}</div>
+            </div>
+            <div class="hist-links">
+              ${item.url ? `<a class="link-btn yt" href="${item.url}" target="_blank" rel="noopener">YouTube</a>` : ''}
+              ${item.instagram_url ? `<a class="link-btn ig" href="${item.instagram_url}" target="_blank" rel="noopener">Instagram</a>` : ''}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      updateClocks();
+    }
+
+    async function loadStatus(manual = false) {
+      try {
+        const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        render(data);
+      } catch (err) {
+        document.getElementById('sync-info').textContent = `Status load error: ${err.message}`;
+      }
+    }
+
+    loadStatus();
+    setInterval(() => loadStatus(false), 60000);
+    setInterval(updateClocks, 1000);
+  </script>
+</body>
+</html>

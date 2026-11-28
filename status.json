@@ -1,0 +1,632 @@
+{
+  "updated_at": "2026-11-29T00:50:32.902297+05:30",
+  "updated_at_ist": "2026-11-29 00:50:32 IST",
+  "timezone": "Asia/Kolkata",
+  "active_window": {
+    "start_hour": 9,
+    "end_hour": 21
+  },
+  "series": [
+    {
+      "id": "business_proposal",
+      "title": "BUSINESS PROPOSAL",
+      "type": "webseries",
+      "is_active": true,
+      "youtube_enabled": true,
+      "instagram_enabled": true,
+      "daily_limit": 5,
+      "clip_duration": 30,
+      "current_part": 107,
+      "total_parts": 1365,
+      "uploaded_count": 106,
+      "remaining_count": 1259,
+      "today_date": "2026-11-29",
+      "today_upload_count": 0,
+      "last_upload_time": "2026-11-28 20:04:00",
+      "slots": [
+        {
+          "hour": 9,
+          "minute": 0,
+          "time": "09:00"
+        },
+        {
+          "hour": 12,
+          "minute": 0,
+          "time": "12:00"
+        },
+        {
+          "hour": 15,
+          "minute": 0,
+          "time": "15:00"
+        },
+        {
+          "hour": 18,
+          "minute": 0,
+          "time": "18:00"
+        },
+        {
+          "hour": 21,
+          "minute": 0,
+          "time": "21:00"
+        }
+      ],
+      "current_episode": {
+        "episode_num": 2,
+        "title": "Episode 02",
+        "ep_part_index": 41,
+        "total_ep_parts": 118
+      },
+      "episodes": [
+        {
+          "episode_num": 1,
+          "title": "Episode 01",
+          "parts_count": 66,
+          "is_completed": true
+        },
+        {
+          "episode_num": 2,
+          "title": "Episode 02",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 3,
+          "title": "Episode 03",
+          "parts_count": 119,
+          "is_completed": false
+        },
+        {
+          "episode_num": 4,
+          "title": "Episode 04",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 5,
+          "title": "Episode 05",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 6,
+          "title": "Episode 06",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 7,
+          "title": "Episode 07",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 8,
+          "title": "Episode 08",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 9,
+          "title": "Episode 09",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 10,
+          "title": "Episode 10",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 11,
+          "title": "Episode 11",
+          "parts_count": 118,
+          "is_completed": false
+        },
+        {
+          "episode_num": 12,
+          "title": "Episode 12",
+          "parts_count": 118,
+          "is_completed": false
+        }
+      ],
+      "recent_history": [
+        {
+          "part": 106,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSek_9MjZW/",
+          "uploaded_at": "2026-11-28 20:04:00"
+        },
+        {
+          "part": 105,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/OfxMRX33j3s",
+          "instagram_url": "https://www.instagram.com/reel/DgSQ0D-sznJ/",
+          "uploaded_at": "2026-11-28 18:03:28"
+        },
+        {
+          "part": 104,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/zaSVSzqLtM0",
+          "instagram_url": "https://www.instagram.com/reel/DgSNiVcMeyp/",
+          "uploaded_at": "2026-11-28 17:34:21"
+        },
+        {
+          "part": 103,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/aby1CevosQY",
+          "instagram_url": "https://www.instagram.com/reel/DgSMkrwMj0w/",
+          "uploaded_at": "2026-11-28 17:26:36"
+        },
+        {
+          "part": 102,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/oKTo-cLzQcs",
+          "instagram_url": "https://www.instagram.com/reel/DgSLm5msWo5/",
+          "uploaded_at": "2026-11-28 17:17:31"
+        },
+        {
+          "part": 101,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFY3PssiKj/",
+          "uploaded_at": "2026-11-23 18:03:17"
+        },
+        {
+          "part": 100,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/2bQtOigq-XY",
+          "instagram_url": "https://www.instagram.com/reel/DgFEQ7kMXrA/",
+          "uploaded_at": "2026-11-23 15:03:15"
+        },
+        {
+          "part": 99,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/X0c5Lkuf8_c",
+          "instagram_url": "https://www.instagram.com/reel/DgEu--jM-AU/",
+          "uploaded_at": "2026-11-23 11:56:55"
+        },
+        {
+          "part": 98,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/Df41ax_MgdK/",
+          "uploaded_at": "2026-11-18 21:02:45"
+        },
+        {
+          "part": 97,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/Df4g1owsopW/",
+          "uploaded_at": "2026-11-18 18:03:14"
+        },
+        {
+          "part": 96,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/xaHKu-EYKFI",
+          "instagram_url": "https://www.instagram.com/reel/Df4MV6xMKqp/",
+          "uploaded_at": "2026-11-18 15:03:41"
+        },
+        {
+          "part": 95,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/IvfL-Y1aACw",
+          "instagram_url": "https://www.instagram.com/reel/Df33zuss0rO/",
+          "uploaded_at": "2026-11-18 12:04:25"
+        },
+        {
+          "part": 94,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/ryo8HLC6Rj4",
+          "instagram_url": "https://www.instagram.com/reel/Df3p364MgDR/",
+          "uploaded_at": "2026-11-18 10:02:40"
+        },
+        {
+          "part": 93,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/Df2Ql4JMJ3x/",
+          "uploaded_at": "2026-11-17 21:02:50"
+        },
+        {
+          "part": 92,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/Df18Mp9M48M/",
+          "uploaded_at": "2026-11-17 18:04:26"
+        },
+        {
+          "part": 91,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/k5D9yrdiEwE",
+          "instagram_url": "https://www.instagram.com/reel/Df16yvqMqaB/",
+          "uploaded_at": "2026-11-17 17:52:14"
+        },
+        {
+          "part": 90,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/LuWgIFXEy1E",
+          "instagram_url": "https://www.instagram.com/reel/Df1S1fZMB4u/",
+          "uploaded_at": "2026-11-17 12:02:45"
+        },
+        {
+          "part": 89,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/fYfovnUwj7U",
+          "instagram_url": "https://www.instagram.com/reel/Df1B8GeMQtE/",
+          "uploaded_at": "2026-11-17 09:35:03"
+        },
+        {
+          "part": 88,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/RbO_Sd0Jllo",
+          "instagram_url": "https://www.instagram.com/reel/Dfzr3eZsMws/",
+          "uploaded_at": "2026-11-16 21:03:26"
+        },
+        {
+          "part": 87,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/OY_FUbes0uE",
+          "instagram_url": "https://www.instagram.com/reel/DfzXUNjMxy3/",
+          "uploaded_at": "2026-11-16 18:03:56"
+        },
+        {
+          "part": 86,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/XDMN0LYw6Pg",
+          "instagram_url": "https://www.instagram.com/reel/DfzCt0-Mw_M/",
+          "uploaded_at": "2026-11-16 15:03:19"
+        },
+        {
+          "part": 85,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/cfMSTCdxe2g",
+          "instagram_url": "https://www.instagram.com/reel/DfyuGDusHPS/",
+          "uploaded_at": "2026-11-16 12:03:12"
+        },
+        {
+          "part": 84,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/FxXllurGwxc",
+          "instagram_url": "",
+          "uploaded_at": "2026-11-16 11:14:27"
+        },
+        {
+          "part": 83,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/zDxPgOH6kjY",
+          "instagram_url": "https://www.instagram.com/reel/DfwyfR-sl0E/",
+          "uploaded_at": "2026-11-15 18:03:08"
+        },
+        {
+          "part": 82,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/LgzkNzE7vmo",
+          "instagram_url": "https://www.instagram.com/reel/Dfwd7LCs2Ft/",
+          "uploaded_at": "2026-11-15 15:03:22"
+        }
+      ]
+    },
+    {
+      "id": "the_remarried_empress",
+      "title": "THE REMARRIED EMPRESS",
+      "type": "webseries",
+      "is_active": true,
+      "youtube_enabled": true,
+      "instagram_enabled": true,
+      "daily_limit": 15,
+      "clip_duration": 30,
+      "current_part": 143,
+      "total_parts": 248,
+      "uploaded_count": 142,
+      "remaining_count": 106,
+      "today_date": "2026-11-29",
+      "today_upload_count": 0,
+      "last_upload_time": "2026-11-28 21:02:50",
+      "slots": [
+        {
+          "hour": 9,
+          "minute": 0,
+          "time": "09:00"
+        },
+        {
+          "hour": 9,
+          "minute": 51,
+          "time": "09:51"
+        },
+        {
+          "hour": 10,
+          "minute": 43,
+          "time": "10:43"
+        },
+        {
+          "hour": 11,
+          "minute": 34,
+          "time": "11:34"
+        },
+        {
+          "hour": 12,
+          "minute": 26,
+          "time": "12:26"
+        },
+        {
+          "hour": 13,
+          "minute": 17,
+          "time": "13:17"
+        },
+        {
+          "hour": 14,
+          "minute": 9,
+          "time": "14:09"
+        },
+        {
+          "hour": 15,
+          "minute": 0,
+          "time": "15:00"
+        },
+        {
+          "hour": 15,
+          "minute": 51,
+          "time": "15:51"
+        },
+        {
+          "hour": 16,
+          "minute": 43,
+          "time": "16:43"
+        },
+        {
+          "hour": 17,
+          "minute": 34,
+          "time": "17:34"
+        },
+        {
+          "hour": 18,
+          "minute": 26,
+          "time": "18:26"
+        },
+        {
+          "hour": 19,
+          "minute": 17,
+          "time": "19:17"
+        },
+        {
+          "hour": 20,
+          "minute": 9,
+          "time": "20:09"
+        },
+        {
+          "hour": 21,
+          "minute": 0,
+          "time": "21:00"
+        }
+      ],
+      "current_episode": {
+        "episode_num": 5,
+        "title": "Episode 05",
+        "ep_part_index": 57,
+        "total_ep_parts": 85
+      },
+      "episodes": [
+        {
+          "episode_num": 1,
+          "title": "Episode 01",
+          "parts_count": 86,
+          "is_completed": true
+        },
+        {
+          "episode_num": 2,
+          "title": "Episode 2",
+          "parts_count": 0,
+          "is_completed": false
+        },
+        {
+          "episode_num": 3,
+          "title": "Episode 03",
+          "parts_count": 0,
+          "is_completed": false
+        },
+        {
+          "episode_num": 4,
+          "title": "Episode 04",
+          "parts_count": 0,
+          "is_completed": false
+        },
+        {
+          "episode_num": 5,
+          "title": "Episode 05",
+          "parts_count": 85,
+          "is_completed": false
+        },
+        {
+          "episode_num": 6,
+          "title": "Episode 06",
+          "parts_count": 77,
+          "is_completed": false
+        }
+      ],
+      "recent_history": [
+        {
+          "part": 142,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSlYgoM_OC/",
+          "uploaded_at": "2026-11-28 21:02:50"
+        },
+        {
+          "part": 141,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSfgJ8smaz/",
+          "uploaded_at": "2026-11-28 20:11:37"
+        },
+        {
+          "part": 140,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSZk0LMvUz/",
+          "uploaded_at": "2026-11-28 19:20:02"
+        },
+        {
+          "part": 139,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSWsMYMj_Q/",
+          "uploaded_at": "2026-11-28 18:54:19"
+        },
+        {
+          "part": 138,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSV3L4MzAm/",
+          "uploaded_at": "2026-11-28 18:47:02"
+        },
+        {
+          "part": 137,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSU90osUX6/",
+          "uploaded_at": "2026-11-28 18:39:47"
+        },
+        {
+          "part": 136,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSUIqHMJo8/",
+          "uploaded_at": "2026-11-28 18:32:02"
+        },
+        {
+          "part": 135,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSTO8DsN53/",
+          "uploaded_at": "2026-11-28 18:24:45"
+        },
+        {
+          "part": 134,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgSSGurM4LA/",
+          "uploaded_at": "2026-11-28 18:14:19"
+        },
+        {
+          "part": 133,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/8VxRfhXimEQ",
+          "instagram_url": "https://www.instagram.com/reel/DgSRRQrsld3/",
+          "uploaded_at": "2026-11-28 18:07:00"
+        },
+        {
+          "part": 132,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/k6jzF2VSdyU",
+          "instagram_url": "https://www.instagram.com/reel/DgSP1Qasc8r/",
+          "uploaded_at": "2026-11-28 17:57:25"
+        },
+        {
+          "part": 131,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/ZFv9egvoUZ0",
+          "instagram_url": "https://www.instagram.com/reel/DgSO6z-sL2l/",
+          "uploaded_at": "2026-11-28 17:46:52"
+        },
+        {
+          "part": 130,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/lyXqaqpmZzU",
+          "instagram_url": "https://www.instagram.com/reel/DgSODqJsstb/",
+          "uploaded_at": "2026-11-28 17:38:55"
+        },
+        {
+          "part": 129,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/wnN1OKzRfEI",
+          "instagram_url": "https://www.instagram.com/reel/DgSNHFgMQ_w/",
+          "uploaded_at": "2026-11-28 17:30:49"
+        },
+        {
+          "part": 128,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/IFvRVC-8ipA",
+          "instagram_url": "https://www.instagram.com/reel/DgSL0mesYIb/",
+          "uploaded_at": "2026-11-28 17:19:26"
+        },
+        {
+          "part": 127,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFho2bshLo/",
+          "uploaded_at": "2026-11-23 19:20:08"
+        },
+        {
+          "part": 126,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFbwWfM-JV/",
+          "uploaded_at": "2026-11-23 18:28:40"
+        },
+        {
+          "part": 125,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFVQTkMpY2/",
+          "uploaded_at": "2026-11-23 17:31:53"
+        },
+        {
+          "part": 124,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFP_b4MmL5/",
+          "uploaded_at": "2026-11-23 16:45:47"
+        },
+        {
+          "part": 123,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFKCfxMxl3/",
+          "uploaded_at": "2026-11-23 15:53:45"
+        },
+        {
+          "part": 122,
+          "episode_num": 5,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgFEnIoMf1p/",
+          "uploaded_at": "2026-11-23 15:06:42"
+        },
+        {
+          "part": 121,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/DrfuTmIYP7o",
+          "instagram_url": "https://www.instagram.com/reel/DgE-eHcMUHS/",
+          "uploaded_at": "2026-11-23 14:12:47"
+        },
+        {
+          "part": 120,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/reLgGnRrKdY",
+          "instagram_url": "https://www.instagram.com/reel/DgE4bXVMfDt/",
+          "uploaded_at": "2026-11-23 13:19:50"
+        },
+        {
+          "part": 119,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/NglQ4RZTmxk",
+          "instagram_url": "https://www.instagram.com/reel/DgEy3cTMOVw/",
+          "uploaded_at": "2026-11-23 12:31:17"
+        },
+        {
+          "part": 118,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/8MfM1QhqDbg",
+          "instagram_url": "https://www.instagram.com/reel/DgEyAFssvXB/",
+          "uploaded_at": "2026-11-23 12:23:40"
+        }
+      ]
+    }
+  ],
+  "guardian": {
+    "last_check": "2026-11-29 00:22:10",
+    "revived_count": 36,
+    "deleted_duplicates_count": 8
+  }
+}
