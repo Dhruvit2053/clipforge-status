@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T00:50:32.902297+05:30",
-  "updated_at_ist": "2026-11-29 00:50:32 IST",
+  "updated_at": "2026-11-29T00:52:09.282032+05:30",
+  "updated_at_ist": "2026-11-29 00:52:09 IST",
   "timezone": "Asia/Kolkata",
   "active_window": {
     "start_hour": 9,
@@ -625,7 +625,7 @@
     }
   ],
   "guardian": {
-    "last_check": "2026-11-29 00:22:10",
+    "last_check": "2026-11-28 20:57:30",
     "revived_count": 36,
     "deleted_duplicates_count": 8
   }
