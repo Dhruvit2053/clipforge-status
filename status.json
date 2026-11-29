@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T10:58:49.534134+05:30",
-  "updated_at_ist": "2026-11-29 10:58:49 IST",
+  "updated_at": "2026-11-29T18:03:05.111116+05:30",
+  "updated_at_ist": "2026-11-29 18:03:05 IST",
   "timezone": "Asia/Kolkata",
   "active_window": {
     "start_hour": 9,
@@ -16,13 +16,13 @@
       "instagram_enabled": true,
       "daily_limit": 5,
       "clip_duration": 30,
-      "current_part": 108,
+      "current_part": 109,
       "total_parts": 1365,
-      "uploaded_count": 107,
-      "remaining_count": 1258,
+      "uploaded_count": 108,
+      "remaining_count": 1257,
       "today_date": "2026-11-29",
-      "today_upload_count": 1,
-      "last_upload_time": "2026-11-29 10:50:24",
+      "today_upload_count": 2,
+      "last_upload_time": "2026-11-29 18:00:06",
       "slots": [
         {
           "hour": 9,
@@ -53,7 +53,7 @@
       "current_episode": {
         "episode_num": 2,
         "title": "Episode 02",
-        "ep_part_index": 42,
+        "ep_part_index": 43,
         "total_ep_parts": 118
       },
       "episodes": [
@@ -131,6 +131,13 @@
         }
       ],
       "recent_history": [
+        {
+          "part": 108,
+          "episode_num": 2,
+          "url": "https://youtube.com/shorts/Bf2YSMwOfew",
+          "instagram_url": "https://www.instagram.com/reel/DgU1ScWMH9z/",
+          "uploaded_at": "2026-11-29 18:00:06"
+        },
         {
           "part": 107,
           "episode_num": 2,
@@ -298,13 +305,6 @@
           "url": "https://youtube.com/shorts/FxXllurGwxc",
           "instagram_url": "",
           "uploaded_at": "2026-11-16 11:14:27"
-        },
-        {
-          "part": 83,
-          "episode_num": 2,
-          "url": "https://youtube.com/shorts/zDxPgOH6kjY",
-          "instagram_url": "https://www.instagram.com/reel/DfwyfR-sl0E/",
-          "uploaded_at": "2026-11-15 18:03:08"
         }
       ]
     },
@@ -317,13 +317,13 @@
       "instagram_enabled": true,
       "daily_limit": 15,
       "clip_duration": 30,
-      "current_part": 144,
+      "current_part": 145,
       "total_parts": 248,
-      "uploaded_count": 143,
-      "remaining_count": 105,
+      "uploaded_count": 144,
+      "remaining_count": 104,
       "today_date": "2026-11-29",
-      "today_upload_count": 1,
-      "last_upload_time": "2026-11-29 10:58:47",
+      "today_upload_count": 2,
+      "last_upload_time": "2026-11-29 18:03:03",
       "slots": [
         {
           "hour": 9,
@@ -404,7 +404,7 @@
       "current_episode": {
         "episode_num": 5,
         "title": "Episode 05",
-        "ep_part_index": 58,
+        "ep_part_index": 59,
         "total_ep_parts": 85
       },
       "episodes": [
@@ -446,6 +446,13 @@
         }
       ],
       "recent_history": [
+        {
+          "part": 144,
+          "episode_num": 5,
+          "url": "https://youtube.com/shorts/jlmGAa7NgEM",
+          "instagram_url": "https://www.instagram.com/reel/DgU1kaRsyha/",
+          "uploaded_at": "2026-11-29 18:03:03"
+        },
         {
           "part": 143,
           "episode_num": 5,
@@ -613,19 +620,12 @@
           "url": "https://youtube.com/shorts/reLgGnRrKdY",
           "instagram_url": "https://www.instagram.com/reel/DgE4bXVMfDt/",
           "uploaded_at": "2026-11-23 13:19:50"
-        },
-        {
-          "part": 119,
-          "episode_num": 5,
-          "url": "https://youtube.com/shorts/NglQ4RZTmxk",
-          "instagram_url": "https://www.instagram.com/reel/DgEy3cTMOVw/",
-          "uploaded_at": "2026-11-23 12:31:17"
         }
       ]
     }
   ],
   "guardian": {
-    "last_check": "2026-11-29 10:47:37",
+    "last_check": "2026-11-29 17:57:21",
     "revived_count": 36,
     "deleted_duplicates_count": 8
   }
