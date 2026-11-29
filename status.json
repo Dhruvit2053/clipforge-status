@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:42:18.828101+05:30",
-  "updated_at_ist": "2026-11-29 03:42:18 IST",
+  "updated_at": "2026-11-29T10:53:51.205199+05:30",
+  "updated_at_ist": "2026-11-29 10:53:51 IST",
   "timezone": "Asia/Kolkata",
   "active_window": {
     "start_hour": 9,
@@ -16,13 +16,13 @@
       "instagram_enabled": true,
       "daily_limit": 5,
       "clip_duration": 30,
-      "current_part": 107,
+      "current_part": 108,
       "total_parts": 1365,
-      "uploaded_count": 106,
-      "remaining_count": 1259,
+      "uploaded_count": 107,
+      "remaining_count": 1258,
       "today_date": "2026-11-29",
-      "today_upload_count": 0,
-      "last_upload_time": "2026-11-28 20:04:00",
+      "today_upload_count": 1,
+      "last_upload_time": "2026-11-29 10:50:24",
       "slots": [
         {
           "hour": 9,
@@ -53,7 +53,7 @@
       "current_episode": {
         "episode_num": 2,
         "title": "Episode 02",
-        "ep_part_index": 41,
+        "ep_part_index": 42,
         "total_ep_parts": 118
       },
       "episodes": [
@@ -131,6 +131,13 @@
         }
       ],
       "recent_history": [
+        {
+          "part": 107,
+          "episode_num": 2,
+          "url": "",
+          "instagram_url": "https://www.instagram.com/reel/DgUEHJ2MFcA/",
+          "uploaded_at": "2026-11-29 10:50:24"
+        },
         {
           "part": 106,
           "episode_num": 2,
@@ -298,13 +305,6 @@
           "url": "https://youtube.com/shorts/zDxPgOH6kjY",
           "instagram_url": "https://www.instagram.com/reel/DfwyfR-sl0E/",
           "uploaded_at": "2026-11-15 18:03:08"
-        },
-        {
-          "part": 82,
-          "episode_num": 2,
-          "url": "https://youtube.com/shorts/LgzkNzE7vmo",
-          "instagram_url": "https://www.instagram.com/reel/Dfwd7LCs2Ft/",
-          "uploaded_at": "2026-11-15 15:03:22"
         }
       ]
     },
@@ -625,7 +625,7 @@
     }
   ],
   "guardian": {
-    "last_check": "2026-11-28 20:57:30",
+    "last_check": "2026-11-29 10:47:37",
     "revived_count": 36,
     "deleted_duplicates_count": 8
   }
