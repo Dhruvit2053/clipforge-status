@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:58:44.576939+05:30",
-  "updated_at_ist": "2026-12-01 10:58:44 IST",
+  "updated_at": "2026-12-02T03:24:26.986060+05:30",
+  "updated_at_ist": "2026-12-02 03:24:26 IST",
   "timezone": "Asia/Kolkata",
   "active_window": {
     "start_hour": 9,
@@ -20,8 +20,8 @@
       "total_parts": 1365,
       "uploaded_count": 112,
       "remaining_count": 1253,
-      "today_date": "2026-12-01",
-      "today_upload_count": 1,
+      "today_date": "2026-12-02",
+      "today_upload_count": 0,
       "last_upload_time": "2026-12-01 10:56:30",
       "slots": [
         {
@@ -321,8 +321,8 @@
       "total_parts": 248,
       "uploaded_count": 148,
       "remaining_count": 100,
-      "today_date": "2026-12-01",
-      "today_upload_count": 1,
+      "today_date": "2026-12-02",
+      "today_upload_count": 0,
       "last_upload_time": "2026-12-01 10:58:42",
       "slots": [
         {
